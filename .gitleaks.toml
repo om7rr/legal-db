@@ -1,0 +1,17 @@
+# gitleaks config for legal-db.
+title = "legal-db secret scan"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Local-only, non-secret development defaults"
+paths = [
+    '''\.env\.example$''',
+    '''docker-compose\.yml$''',
+    '''README\.md$''',
+]
+regexes = [
+    '''POSTGRES_PASSWORD:-postgres''',
+    '''Password=postgres''',
+]

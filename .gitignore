@@ -1,0 +1,13 @@
+# Secrets / local config
+.env
+*.env
+!.env.example
+
+# Local backups
+backups/
+*.dump
+*.sql.gz
+
+# OS
+.DS_Store
+Thumbs.db
